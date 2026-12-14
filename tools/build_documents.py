@@ -19,7 +19,8 @@ def management_report(result):
         doc.add_heading(heading, level=1)
         for block in blocks:
             if block[0] == "text":
-                doc.add_paragraph(block[1])
+                paragraph = doc.add_paragraph(block[1])
+                paragraph.paragraph_format.keep_with_next = True
             elif block[0] == "list":
                 for line in block[1]:
                     doc.add_paragraph(line, style="List Bullet")
