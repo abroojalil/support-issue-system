@@ -1,0 +1,4 @@
+Here are some customer complaints. Sort them into categories, say how urgent each one is,
+tell me what keeps coming up and suggest what we should do about it.
+
+{complaints}

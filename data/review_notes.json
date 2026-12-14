@@ -1,0 +1,15 @@
+{
+  "T08": {"final_category": "Product Defect", "final_priority": "High",
+          "note": "AI is right. The complaint says the blade 'nearly cut my hand', which is a safety risk. Python has no keyword for this wording, so it fell back to the score of 6."},
+  "T11": {"final_category": "Delivery", "final_priority": "High",
+          "final_theme": "Late or missing delivery",
+          "note": "The cause is a three week delay; the refund request follows from it, so the category stays Delivery (the AI chose what the customer wants done). Priority stays High: the score is 8 and the customer wants to cancel. The AI never saw the score."},
+  "T13": {"final_category": "Customer Service", "final_priority": "Low",
+          "note": "A suggestion about support opening hours. The AI chose Other because no complaint is being made; Customer Service is more useful for routing."},
+  "T15": {"final_category": "Delivery", "final_priority": "Moderate",
+          "note": "AI is right. A toaster instead of a grinder is a wrong item. Python matched no keyword and repeated the wrong category picked on the form."},
+  "T17": {"final_category": "Product Defect", "final_priority": "High",
+          "note": "Both readings are reasonable. Python saw one product word and one service word and let the form break the tie. The damaged machine is the underlying problem; the unanswered messages are why it is urgent."},
+  "T22": {"final_category": "Customer Service", "final_priority": "Moderate",
+          "note": "Category agrees once the form's wrong value is ignored. The AI read a simple question (Low); the score of 5 and two conflicting answers justify Moderate."}
+}

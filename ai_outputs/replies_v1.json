@@ -1,0 +1,36 @@
+{
+  "replies": [
+    {
+      "ticket": "T01",
+      "reply": "Hello, I'm sorry you were charged twice for your blender. I understand how worrying it is to see the money leave your account both times. Please reply with your order number and the date and amount of each charge (a screenshot of your bank statement is fine, with your full account and card numbers hidden). We will check both payments against your order. If we confirm a duplicate charge, the extra payment should be refunded to you, and we will tell you when it has been sent and how long your bank may take to show it."
+    },
+    {
+      "ticket": "T03",
+      "reply": "Thank you for calling about your kettle, and I'm sorry this happened. You did the right thing by stopping. Please do not switch it on again. Unplug it at the wall if it is still plugged in and it is safe to do so. If you see smoke or flames, move away and call the emergency services. Is anyone hurt, and was anything else damaged? Please keep the kettle, its packaging and your receipt, and do not try to open or repair it. We will record this as a safety issue and pass it to the team that handles product faults. Please give me your order number and the best way to reach you, so we can arrange next steps, including a replacement or refund."
+    },
+    {
+      "ticket": "T04",
+      "reply": "I'm sorry, I understand how alarming this is. Your request to lock the account needs urgent action, and it needs to go to our account security team, who will have to confirm it is you. Please send your name, the original email address on the account, and a recent order number. Please do not send your password or full card details. In the meantime, change the password on your email account, and change it anywhere else you used the same password. If a card or payment method is saved on your account, check your bank statements and contact your bank straight away if you see anything you don't recognise. The account should not be treated as locked until we confirm it to you."
+    },
+    {
+      "ticket": "T08",
+      "reply": "I'm very sorry, that must have been frightening. Were you or anyone else injured? If so, please get medical help first. Please stop using the blender now, unplug it, and do not touch the loose blade or try to refit it. Keep the blender, all its parts, the packaging and your receipt somewhere safe, out of reach of children. Please send us your order number and, only if you can do it without handling the blade, a photo of the blender and the model label. We are treating this as a safety issue that needs to be passed on urgently, and we will contact you about collection and a refund or replacement."
+    },
+    {
+      "ticket": "T11",
+      "reply": "I'm so sorry your gift did not arrive in time for the birthday. That is really disappointing. You have asked to cancel the order and get your money back, and we will take that as your request. Please send your order number so we can check where the parcel is, cancel it and arrange your refund. If it has already been dispatched, you may be asked to refuse the delivery or return it, and we will explain how. We will confirm in writing once the cancellation and refund have been processed."
+    },
+    {
+      "ticket": "T17",
+      "reply": "I'm truly sorry. Having to write four times about a damaged washing machine without a reply is not acceptable, and you are entitled to contact consumer protection if you wish. Your complaint needs to be escalated to a supervisor and handled by one named person. Please reply with your order number, the delivery date, photos of the damage and the dates of your earlier messages, if you have them. Please tell us whether you would prefer a repair, replacement or refund. If the machine is leaking or the damage affects the power cord or other electrics, please do not use it, and unplug it if it is safe to do so."
+    },
+    {
+      "ticket": "T19",
+      "reply": "We're very sorry to hear your son was hurt, and we hope he is all right. Please stop using the charger now and unplug it only if it is safe to do so. Cool the burn under cool running water for 20 minutes (no ice or creams) and get medical advice, especially for a young child. Call emergency services if it is serious. Please keep the charger and any packaging, without using it. Send us a private message with your contact details and order number so we can follow up urgently. Please don't post personal details here."
+    },
+    {
+      "ticket": "T23",
+      "reply": "Hi [name], I'm sorry the discount code did not apply and you paid full price. Please share your order number, the code you used and, if you have it, a screenshot of the offer or the error message. We will check the code's terms and your order. If the code should have applied, we will arrange for the difference to be refunded and let you know the amount."
+    }
+  ]
+}

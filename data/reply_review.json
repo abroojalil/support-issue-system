@@ -1,0 +1,12 @@
+{
+  "T01": {"note": "Approved as drafted. Matches the complaint and promises nothing."},
+  "T03": {"note": "Approved as drafted. Stop-use advice present."},
+  "T04": {"note": "Approved as drafted. A staff member must secure the account before sending; the reply does not claim it is locked."},
+  "T08": {"note": "Approved as drafted. Stop-use and medical advice present."},
+  "T11": {"note": "Approved as drafted. Acknowledges the cancellation request without promising it."},
+  "T17": {"note": "Edited: removed the request for dates of earlier messages. Finding them is the company's job after four contacts.",
+          "edited_reply": "Hello,\n\nI'm sorry you have had to write four times about your damaged washing machine without a reply. If the damage could make it unsafe, please stop using it. The team will check your order, your earlier messages and the damage. Please send your order number, a short description and photos of the damage. The team will review this and tell you the result."},
+  "T19": {"note": "Approved as drafted. Should be followed by a phone call because a child was hurt."},
+  "T23": {"note": "Edited: removed the password and card warning, which has nothing to do with a discount code.",
+          "edited_reply": "Hello,\n\nI'm sorry your discount code did not apply and you paid full price. The team will check your order and whether the code was valid for it. Please send your order number and the discount code you entered. The team will review this and tell you the result."}
+}

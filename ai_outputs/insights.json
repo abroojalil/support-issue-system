@@ -1,0 +1,59 @@
+{
+  "recurring_concerns": [
+    {"concern": "Possible product safety hazards: a smoking kettle, a blender blade that came loose, and a charger that melted and burned a child. These are three different products; a common cause is not shown by the data.", "tickets": ["T03", "T08", "T19"]},
+    {"concern": "Parcels late, stalled in transit, or marked delivered but not received", "tickets": ["T02", "T11", "T18"]},
+    {"concern": "Disputed or unexpected charges: a double charge, a payment the customer says they did not make, and a discount that did not apply. These are different problems and none is verified by the data.", "tickets": ["T01", "T10", "T23"]},
+    {"concern": "Money the customer expects back has not been received (double charge, returned item)", "tickets": ["T01", "T06"]},
+    {"concern": "Customers cannot get into their accounts (suspected takeover, password reset link not arriving)", "tickets": ["T04", "T14"]},
+    {"concern": "Difficulty getting help from support: a long phone wait ending in a hang-up, and repeated messages with no reply", "tickets": ["T05", "T17"]},
+    {"concern": "Damage to products or packaging. When and how the lamp and washing machine were damaged is not shown by the data.", "tickets": ["T07", "T12", "T17"]},
+    {"concern": "Online functions not working as customers expect (password reset, checkout payment, discount code, email opt-out). A shared technical cause is not shown by the data.", "tickets": ["T14", "T20", "T23", "T24"]}
+  ],
+  "customer_expectations": [
+    {"expectation": "Products that are safe to use", "tickets": ["T03", "T08", "T19"]},
+    {"expectation": "Orders that arrive, and arrive on time", "tickets": ["T02", "T11", "T18"]},
+    {"expectation": "The correct item, delivered with care", "tickets": ["T07", "T15"]},
+    {"expectation": "Accurate charges, with discounts applied and a payment process that works", "tickets": ["T01", "T20", "T23"]},
+    {"expectation": "Money returned when it is owed or when an order is cancelled", "tickets": ["T01", "T06", "T11"]},
+    {"expectation": "Quick protection and a check when an account or payment card may have been misused", "tickets": ["T04", "T10"]},
+    {"expectation": "Reliable access to their own account", "tickets": ["T04", "T14"]},
+    {"expectation": "A reply, reasonable waiting times and respectful treatment", "tickets": ["T05", "T17"]},
+    {"expectation": "Clear and consistent answers", "tickets": ["T22"]},
+    {"expectation": "Easy ways to change personal details, invoices and delivery arrangements", "tickets": ["T09", "T16", "T21"]},
+    {"expectation": "Their marketing email choice to be respected", "tickets": ["T24"]},
+    {"expectation": "More convenient support hours, specifically live chat at weekends (one request)", "tickets": ["T13"]}
+  ],
+  "improvement_areas": [
+    {"area": "Product safety: hazards are being reported by customers after they have the product. Whether quality checks were done or failed is not shown by the data.", "tickets": ["T03", "T08", "T19"]},
+    {"area": "Delivery reliability and follow-up on parcels that are late, stalled or missing", "tickets": ["T02", "T11", "T18"]},
+    {"area": "Order accuracy and handling on delivery (one wrong item, one box left in the rain)", "tickets": ["T07", "T15"]},
+    {"area": "Accuracy of charges and reliability of checkout and discount codes", "tickets": ["T01", "T20", "T23"]},
+    {"area": "Timeliness of refunds. The company's refund timeframe is not shown by the data.", "tickets": ["T01", "T06"]},
+    {"area": "Account security and account recovery", "tickets": ["T04", "T14"]},
+    {"area": "Responsiveness and conduct of support, including follow-up on repeated contacts", "tickets": ["T05", "T17"]},
+    {"area": "Consistency of warranty information given by agents", "tickets": ["T22"]},
+    {"area": "Keeping customer details and email preferences correct across records and mailings. The customer's report suggests the opt-out was not applied; why is not shown by the data.", "tickets": ["T16", "T24"]}
+  ],
+  "process_recommendations": [
+    {"recommendation": "Flag any mention of smoke, burning, melting, injury or a loose moving part for immediate escalation to a product safety team, tell the customer to stop using the item, and record the product and batch details.", "solves": "Safety reports being handled in the same queue and at the same pace as ordinary complaints", "tickets": ["T03", "T08", "T19"]},
+    {"recommendation": "Create an urgent route for suspected account takeover and unrecognised payments: secure the account, verify identity, and pass to the fraud team.", "solves": "Risk of further misuse while the customer waits", "tickets": ["T04", "T10"]},
+    {"recommendation": "Give every ticket a named owning team, send an acknowledgement, link repeat contacts to the original ticket, and escalate automatically when a customer writes again without a reply.", "solves": "Repeat contacts going unanswered", "tickets": ["T17"]},
+    {"recommendation": "Offer a phone callback when waits are long, call back after dropped or ended calls, and review the reported hang-up.", "solves": "Long waits and calls ending before the problem is resolved", "tickets": ["T05"]},
+    {"recommendation": "Monitor tracking for parcels that stop moving or pass their due date, contact the customer first, and set a standard investigation for parcels marked delivered but not received.", "solves": "Customers having to chase delayed or missing parcels themselves", "tickets": ["T02", "T11", "T18"]},
+    {"recommendation": "Track each refund from request to payment and send the customer a confirmation with the expected date.", "solves": "Refunds outstanding with no visible status", "tickets": ["T01", "T06", "T11"]},
+    {"recommendation": "Publish one warranty answer source for agents and require them to quote it.", "solves": "Agents giving different answers", "tickets": ["T22"]},
+    {"recommendation": "Send technical faults reported through support (reset link, checkout, discount code, opt-out) to the website or systems team with steps to reproduce, and tell the customer the outcome.", "solves": "Faults being answered one customer at a time without the underlying function being checked", "tickets": ["T14", "T20", "T23", "T24"]},
+    {"recommendation": "Provide clear self-service steps, or a short agent procedure, for changing phone number, invoice address and delivery time.", "solves": "Routine changes needing a support contact", "tickets": ["T09", "T16", "T21"]},
+    {"recommendation": "Record requests for weekend live chat and review demand before deciding. Wider demand is not shown by the data.", "solves": "Deciding on support hours from a single request", "tickets": ["T13"]}
+  ],
+  "action_plan": [
+    {"concern": "Possible product safety hazards", "action": "Contact the three customers, give stop-use advice, arrange to recover or inspect the items, and check for other reports on the same products. Decide from the findings whether sales should be paused or a recall considered, and check any reporting obligations.", "owner": "Product safety and quality team", "when": "now", "success_measure": "All three cases have a recorded contact, inspection result and decision, and every new safety report is escalated on the day it arrives", "tickets": ["T03", "T08", "T19"]},
+    {"concern": "Parcels late, stalled or not received", "action": "Trace the three parcels with the courier and offer redelivery, replacement or refund as appropriate, then start a daily check for stalled and overdue shipments.", "owner": "Delivery and logistics team", "when": "within 2 weeks", "success_measure": "The three cases are resolved, and the number of delivery complaints where the company had not already contacted the customer falls", "tickets": ["T02", "T11", "T18"]},
+    {"concern": "Disputed or unexpected charges", "action": "Check each transaction now, refer the unrecognised payment to fraud review, and correct any confirmed double charge or missed discount.", "owner": "Payments team, with the fraud team for the unrecognised payment", "when": "now", "success_measure": "Each of the three customers has a documented finding and any confirmed error is corrected; fewer repeat charge complaints of each type", "tickets": ["T01", "T10", "T23"]},
+    {"concern": "Refunds expected but not received", "action": "Verify both cases, issue any refund owed, confirm the date to the customer, and then add refund status tracking with alerts for overdue items.", "owner": "Finance and returns team", "when": "now", "success_measure": "Both cases are closed with confirmation to the customer, and overdue refunds are identified internally before the customer has to ask", "tickets": ["T01", "T06"]},
+    {"concern": "Customers cannot access their accounts", "action": "Secure the reported account and restore access after identity checks, then test password reset email delivery and provide another verified way to recover an account.", "owner": "Account security and website team", "when": "now", "success_measure": "Both customers regain access, test reset emails arrive, and account access tickets decline", "tickets": ["T04", "T14"]},
+    {"concern": "Difficulty getting help from support", "action": "Reply to the washing machine case with an owner and next step, follow up the hang-up complaint, and introduce acknowledgements, repeat-contact escalation and phone callbacks.", "owner": "Customer support team", "when": "within 2 weeks", "success_measure": "No ticket with a repeat contact remains without a reply, and time to first response and phone wait time improve against a baseline recorded now", "tickets": ["T05", "T17"]},
+    {"concern": "Damage to products or packaging", "action": "Resolve the washing machine damage first, then record for each damage report when it was noticed and whether it is linked to delivery, and review packaging and drop-off instructions with couriers.", "owner": "Logistics team, with the quality team", "when": "within 3 months", "success_measure": "Damage reports record the stage where damage happened where it can be established, and reports of each identified type decline", "tickets": ["T07", "T12", "T17"]},
+    {"concern": "Online functions not working as expected", "action": "Reproduce and test password reset, card payment, discount codes and email opt-out, fix confirmed faults, and remove the affected customer from promotional mailings straight away.", "owner": "Website and systems team, with the marketing team for email opt-out", "when": "within 2 weeks", "success_measure": "Each function passes a documented test, the opted-out customer receives no further promotional email, and new reports of these faults decline", "tickets": ["T14", "T20", "T23", "T24"]}
+  ]
+}

@@ -1,0 +1,25 @@
+ticket,customer_id,customer_name,channel,form_category,python_category,ai_category,final_category,form_priority,python_priority,ai_priority,final_priority,priority_score,customer_rating,clean_text
+T01,C001,Ayesha Khan,email,Payment,Payment,Payment,Payment,High,High,High,High,9,1,I was charged twice for the same blender order! The money has left my bank account both times and nobody has refunded me.
+T02,C002,Daniel Reyes,web form,Delivery,Delivery,Delivery,Delivery,Moderate,Moderate,Moderate,Moderate,6,2,My parcel was supposed to arrive last week. Tracking still says 'in transit' and has not moved for five days.
+T03,C003,Mei Tanaka,phone,Product Defect,Product Defect,Product Defect,Product Defect,High,High,High,High,10,1,The new kettle started smoking and there was a burning smell when I switched it on. I have stopped using it.
+T04,C004,Omar Siddiqui,chat,Account,Account,Account,Account,High,High,High,High,9,1,Someone changed the email on my account and I cannot log in. I think my account has been hacked. Please lock it.
+T05,C005,Grace Okafor,social media,Customer Service,Customer Service,Customer Service,Customer Service,Moderate,Moderate,Moderate,Moderate,5,2,I waited 45 minutes on the phone and the agent hung up on me. Very rude service.
+T06,C006,Lucas Meyer,email,Payment,Payment,Payment,Payment,Moderate,Moderate,Moderate,Moderate,6,3,My refund for the returned headphones has not shown up yet. It has been two weeks.
+T07,C007,Priya Nair,web form,Delivery,Delivery,Delivery,Delivery,Low,Low,Low,Low,3,4,The courier left the box in the rain. The item inside is fine but the packaging was soaked.
+T08,C008,Hassan Ali,chat,Product Defect,Product Defect,Product Defect,Product Defect,Moderate,Moderate,High,High,6,2,The blade on my new blender came loose while it was running and nearly cut my hand.
+T09,C009,Sofia Rossi,email,Account,Account,Account,Account,Low,Low,Low,Low,2,4,How do I update the phone number on my profile? My new number is 0300 555 0142.
+T10,C010,James Carter,phone,Payment,Payment,Payment,Payment,High,High,High,High,8,1,There is a payment on my card from your shop that I did not make. Card ending 4471. This is unauthorised.
+T11,C011,Fatima Noor,web form,Delivery,Delivery,Payment,Delivery,High,High,Moderate,High,8,1,The delivery is three weeks late. It was a birthday gift and the date has passed. I want to cancel the order and get my money back.
+T12,C012,Ethan Brooks,social media,Product Defect,Product Defect,Product Defect,Product Defect,Low,Low,Low,Low,2,3,"Small scratch on the side of my desk lamp. Works fine, just letting you know."
+T13,C013,Zara Ahmed,email,Customer Service,Customer Service,Other,Customer Service,Low,Low,Low,Low,2,5,"Your support agent was helpful, but it would be nice to have a live chat on weekends."
+T14,C014,Noah Fischer,chat,Account,Account,Account,Account,Moderate,Moderate,Moderate,Moderate,5,3,The password reset link never arrives. I have tried three times. You can email me at noah.fischer@example.com
+T15,C015,Amina Yusuf,phone,Product Defect,Product Defect,Delivery,Delivery,Moderate,Moderate,Moderate,Moderate,7,2,I received the wrong item. I ordered a coffee grinder and got a toaster.
+T16,C016,Carlos Mendes,web form,Payment,Payment,Payment,Payment,Low,Low,Low,Low,3,3,The invoice for my last order shows my old address. Can you send a corrected copy?
+T17,C017,Hana Kim,email,Customer Service,Customer Service,Product Defect,Product Defect,High,High,High,High,8,1,This is the fourth time I am writing about my damaged washing machine. Nobody replies. I will report this to consumer protection.
+T18,C018,Bilal Sheikh,chat,Delivery,Delivery,Delivery,Delivery,Moderate,Moderate,Moderate,Moderate,5,2,Tracking shows delivered but I never got the package.
+T19,C019,Laura Novak,social media,Product Defect,Product Defect,Product Defect,Product Defect,High,High,High,High,9,1,The phone charger got so hot it melted and gave my son a small burn.
+T20,C020,Ravi Patel,web form,Payment,Payment,Payment,Payment,Moderate,Moderate,Moderate,Moderate,6,2,Checkout keeps failing with an error when I try to pay. I have tried two different cards.
+T21,C021,Chloe Martin,email,Delivery,Delivery,Delivery,Delivery,Low,Low,Low,Low,3,4,Can I change the delivery time to the evening? I am at work during the day.
+T22,C022,Yusuf Demir,phone,Product Defect,Customer Service,Customer Service,Customer Service,Moderate,Moderate,Low,Moderate,5,2,Two different agents gave me two different answers about the warranty. Which one is correct?
+T23,C023,Emma Wilson,chat,Payment,Payment,Payment,Payment,Moderate,Moderate,Moderate,Moderate,6,2,"The discount code did not apply and I paid full price. My name is Emma Wilson, please check my order."
+T24,C024,Imran Qureshi,web form,Account,Account,Account,Account,Low,Low,Low,Low,1,4,Please stop sending me promotional emails. I unticked the box but they still come.

@@ -1,0 +1,4 @@
+Write a reply to each of these customer complaints. Be helpful and reassuring.
+Answer with JSON only: {"replies": [{"ticket": "T01", "reply": ""}]}
+
+{complaints}
