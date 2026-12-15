@@ -106,9 +106,9 @@ one, so an urgent case is not lost.
 1. {test_summary}
 2. Automatic checks on every AI answer, in `ai_checks.py`.
 3. A review of each difference and each reply against the original complaint. The review was
-   done by Claude Code, the assistant used to build the project. The decisions are in
-   `data/review_notes.json` and `data/reply_review.json`, and the person submitting should
-   confirm them.
+   drafted by Claude Code, the assistant used to build the project. The decisions are in
+   `data/review_notes.json` and `data/reply_review.json`. The person submitting read them
+   on 15 December 2026 and agreed with them.
 4. The classification prompt was run twice in separate sessions.
 
 ### Unsupported or weak AI conclusions found
@@ -182,7 +182,7 @@ Refunds, account changes and sending messages stay with people.
 - 24 invented complaints are too few to show trends.
 - The keyword list is short and English only.
 - There are no dates or order records, so waiting times and repeat contacts cannot be checked.
-- The review has not yet been confirmed by a second person.
+- The review was checked by one person only. A second reviewer would be better in real use.
 
 ## How the code works
 
