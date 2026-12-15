@@ -11,7 +11,7 @@ NAVY = RGBColor(0x1F, 0x3A, 0x5F)
 
 def new_document(title, subtitle, landscape=False):
     document = Document()
-    document.core_properties.author = ""
+    document.core_properties.author = "Abroo Jalil"
     document.core_properties.title = title
     section = document.sections[0]
     section.page_width, section.page_height = Inches(8.27), Inches(11.69)  # A4
