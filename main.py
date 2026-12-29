@@ -2,11 +2,12 @@
 
 python main.py            process the data and print records, summary and report
 python main.py --lookup   also look up customers by ID
+python main.py --live     also ask the Claude API again (needs your own API key)
 """
 import os
 import sys
 
-from support import ai_checks, display, loader, pipeline, report
+from support import ai_checks, display, live, loader, pipeline, report
 
 
 def lookup_loop(result):
@@ -28,7 +29,7 @@ def lookup_loop(result):
 
 def main(arguments):
     for option in arguments:
-        if option != "--lookup":
+        if option not in ("--lookup", "--live"):
             print(f"Unknown option: {option}\n{__doc__}")
             return 2
     os.chdir(os.path.dirname(os.path.abspath(__file__)))
@@ -61,9 +62,21 @@ def main(arguments):
     except Exception as error:  # last safety net so the user never sees a crash dump
         print(f"Unexpected error: {type(error).__name__}: {error}")
         return 1
+    status = 0
+    if "--live" in arguments:
+        print("\nCalling the Claude API with masked complaints. This may take a few minutes "
+              "and is charged to your API account.")
+        try:
+            print(live.run(result))
+        except (live.LiveError, ai_checks.AIOutputError) as error:
+            print(f"Live mode failed: {error}\nThe saved results above are not affected.")
+            status = 1
+        except OSError as error:
+            print(f"Live mode could not use a file: {error}")
+            status = 1
     if "--lookup" in arguments:
         lookup_loop(result)
-    return 0
+    return status
 
 
 if __name__ == "__main__":

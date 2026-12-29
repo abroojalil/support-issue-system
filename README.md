@@ -5,13 +5,24 @@ AI's, and writes a management report. All customer data is invented.
 
 ## Run it
 
-Needs Python 3.10 or newer. No packages, API key or internet connection.
+Needs Python 3.10 or newer. No packages, API key or internet connection, except for `--live`.
 
 ```
 python main.py              # records, summary and management report
 python main.py --lookup     # the same, then look up a customer by ID
 python -m unittest -v       # tests
 ```
+
+Optional live mode calls the Claude API again with the same masked prompts:
+
+```
+pip install anthropic
+$env:ANTHROPIC_API_KEY = "<your key>"     # PowerShell; never put the key in a file here
+python main.py --live
+```
+
+It makes three paid calls to `claude-opus-5-6`. Answers are checked, saved in `output/live/`
+and shown on screen. They are not reviewed and never change the management report.
 
 `main.py` writes `data/customers_processed.csv` and `output/management_report.txt`.
 The AI answers are saved in `ai_outputs/`, so the program gives the same result every time.
