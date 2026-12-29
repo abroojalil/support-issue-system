@@ -61,20 +61,11 @@ mistyped ID with an explanation and asks again.
 
 ## How AI is used
 
-The AI is Claude (model claude-sonnet-5-5), run on 14 December 2026. No paid API was used for these saved answers.
+The AI is Claude (model claude-sonnet-5-5), run on 14 December 2026. No paid API was used.
 Each prompt in `prompts/` was given to a new Claude helper agent inside Claude Code, told to
 read only that file and to save its answer to `ai_outputs/`. The answers are unedited. A
 helper starts without the conversation that built the system, but it does carry Claude
 Code's standing instructions, so it is not a completely blank model.
-
-### Optional live mode
-
-The report always uses the saved answers. `python main.py --live` also sends the same three
-prompts (classification, insights, replies) to the Claude API with the user's own key, using
-the `anthropic` package and the model `claude-opus-5-6`. The same checks run on the answers,
-which are saved in `output/live/`, compared with the saved ones and marked as not reviewed.
-The tests use a stand-in for the AI, so this mode has not been checked against the real
-service by the tests.
 
 ### Sensitive information
 
@@ -215,6 +206,5 @@ Refunds, account changes and sending messages stay with people.
 - `compare.py`: `compare_records` builds one row per ticket; `top_issues` sorts themes by
   number of High complaints, then total weight (High 3, Moderate 2, Low 1), then count.
 - `pipeline.py`: `run` calls the steps in order and returns one dictionary.
-- `live.py`: only for `--live`; calls the API and checks the answers.
 - `report.py`: turns that dictionary into headed sections.
 - `main.py`: prints everything and handles errors.
