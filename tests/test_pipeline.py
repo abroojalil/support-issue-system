@@ -1,6 +1,7 @@
 import unittest
+from unittest import mock
 
-from support import pipeline, report
+from support import ai_checks, pipeline, report
 
 
 class PipelineTests(unittest.TestCase):
@@ -34,6 +35,19 @@ class PipelineTests(unittest.TestCase):
     def test_approved_replies_pass_the_promise_check(self):
         for reply in self.result["replies"]:
             self.assertEqual(reply["final_flags"], [], reply["ticket"])
+
+    def test_incomplete_second_ai_run_is_explained(self):
+        load = ai_checks.load_answer
+
+        def short_second_run(path):
+            answer = load(path)
+            if path.endswith("run2.json"):
+                answer["complaints"].pop()
+            return answer
+
+        with mock.patch.object(ai_checks, "load_answer", short_second_run):
+            with self.assertRaisesRegex(ai_checks.AIOutputError, "T24: no answer"):
+                pipeline.run()
 
     def test_report_holds_the_required_sections(self):
         text = report.to_text(report.build_report(self.result))

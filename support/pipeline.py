@@ -68,9 +68,11 @@ def run(raw_file=RAW_FILE):
 
     run1 = ai_checks.load_answer("ai_outputs/classify_v2_run1.json")["complaints"]
     run2 = ai_checks.load_answer("ai_outputs/classify_v2_run2.json")["complaints"]
-    problems = ai_checks.check_classification(run1, ai_rows)
-    if problems:
-        raise ai_checks.AIOutputError("AI answer failed checks: " + "; ".join(problems))
+    for number, answer in enumerate([run1, run2], start=1):
+        problems = ai_checks.check_classification(answer, ai_rows)
+        if problems:
+            raise ai_checks.AIOutputError(f"AI answer (run {number}) failed checks: "
+                                          + "; ".join(problems))
 
     insights = ai_checks.load_answer("ai_outputs/insights.json")
     problems = ai_checks.check_ticket_references(insights, ai_rows)
