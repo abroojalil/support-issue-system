@@ -13,7 +13,8 @@ CATEGORY_KEYWORDS = {
 }
 
 URGENT_WORDS = ["unauthorised", "unauthorized", "hacked", "charged twice", "smoking",
-                "burning", "burn", "fire", "melted", "shock", "consumer protection"]
+                "burning", "burn", "fire",
+                "nearly cut", "cut my hand", "cut myself", "melted", "shock", "consumer protection"]
 
 
 def normalise_for_search(text):

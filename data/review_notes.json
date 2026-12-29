@@ -1,6 +1,4 @@
 {
-  "T08": {"final_category": "Product Defect", "final_priority": "High",
-          "note": "AI is right. The complaint says the blade 'nearly cut my hand', which is a safety risk. Python has no keyword for this wording, so it fell back to the score of 6."},
   "T11": {"final_category": "Delivery", "final_priority": "High",
           "final_theme": "Late or missing delivery",
           "note": "The cause is a three week delay; the refund request follows from it, so the category stays Delivery (the AI chose what the customer wants done). Priority stays High: the score is 8 and the customer wants to cancel. The AI never saw the score."},

@@ -49,6 +49,16 @@ class PipelineTests(unittest.TestCase):
             with self.assertRaisesRegex(ai_checks.AIOutputError, "T24: no answer"):
                 pipeline.run()
 
+    def test_blade_nearly_cutting_a_hand_is_high(self):
+        record = self.result["records"][7]
+        self.assertEqual(record["customer_id"], "C008")
+        self.assertEqual(record["priority"], "High")
+
+    def test_report_names_customers_not_ai_tickets(self):
+        text = report.to_text(report.build_report(self.result))
+        self.assertNotRegex(text, r"\bT\d\d\b")
+        self.assertIn("C008", text)
+
     def test_report_holds_the_required_sections(self):
         text = report.to_text(report.build_report(self.result))
         for heading in ["Total complaints", "Complaints by category", "Priority levels",

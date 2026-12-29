@@ -47,7 +47,7 @@ A complaint gets the category whose keywords appear most often. If two categorie
 keyword appears, the category picked on the form is used.
 
 Priority is High if the text has an urgent word (for example "hacked", "smoking",
-"charged twice") or the priority score is 8 or more. It is Moderate if the score is 5 to 7 or
+"charged twice", "nearly cut") or the priority score is 8 or more. It is Moderate if the score is 5 to 7 or
 the rating is 1 or 2. Everything else is Low.
 
 ### Invalid data
@@ -91,12 +91,22 @@ values, and every quoted phrase found in the complaint. Python and the AI differ
 
 ### Why they differ
 
-- Python only sees words on its list. "Nearly cut my hand" (T08) and "I received the wrong
-  item" (T15) contain none, although a person understands both at once.
+- Python only sees words on its list. "I received the wrong item" (T15) contains none,
+  although a person understands it at once.
 - The AI reads meaning, but it was not given the priority score or rating, so it can rate a
   complaint lower than the company's own score would (T11, T22).
 - Some complaints fit two categories (T11, T17). Each method breaks the tie differently.
 - A wrong category picked on the form misleads Python when no keyword matches (T15).
+
+### A rule changed because of the comparison
+
+The first version of the rules rated "the blade came loose ... and nearly cut my hand" (T08)
+Moderate, because no urgent word matched. The AI rated it High, and reading the complaint
+showed the AI was right. On 29 December 2026 the phrases "nearly cut", "cut my hand" and
+"cut myself" were added to the urgent list. Whole phrases are used so that "price cut" does
+not count. The list was tuned on this dataset, so new wordings can still be missed.
+
+The management report names customers by ID. Ticket numbers are only used with the AI.
 
 When the two priorities differ and there is no review decision, the system takes the higher
 one, so an urgent case is not lost.
